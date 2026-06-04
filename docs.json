@@ -18,20 +18,35 @@
         ]
       }
     ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    "groups": [
+      {
+        "group": "Getting Started",
+        "icon": "rocket-launch",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Guides",
+        "icon": "notebook",
+        "pages": []
+      },
+      {
+        "group": "Safety",
+        "icon": "shield",
+        "pages": []
+      },
+      {
+        "group": "Programs",
+        "icon": "handshake",
+        "pages": []
+      },
+      {
+        "group": "Support",
+        "icon": "tickets",
+        "pages": []
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
